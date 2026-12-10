@@ -35,7 +35,7 @@ const sandun = {
   ],
   workingOn: ["HRM & ERP systems", "Security scanning & testing tools"],
   askMeAbout: [
-    "React", "Next.js", "Spring Boot", "Laravel", "Express.js", "MySQL",
+    "React", "Next.js", "Spring Boot", "Laravel", "Express.js", "MySQL", "Docker",
     "Web Application Penetration Testing", "SQLi / JWT / Auth Security"
   ]
 };
