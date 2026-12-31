@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm **Sandun Tharaka Perera**
 
-### 💻 Associate Software Engineer | Full-Stack Developer | Cyber Security Analyst | Ethical Hacker
+### 💻 Associate Software Engineer | Full-Stack Developer | Cyber Security Analyst | Penetration Tester
 
 <p align="center">
   <em>Building secure, high-performance applications and breaking them (safely) to make them stronger</em>
